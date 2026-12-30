@@ -64,4 +64,4 @@ Build and manage **6 upgradable industrial facilities** (Lv.1 → Lv.5) with liv
 
 ## 👤 Developer
 
-Developed by **Alperen Kırca** ([@alperennkirca](https://github.com/alperennkirca))
+Developed by **Alpi Studios (Fettah Alperen KIRCA)** ([@alperennkirca](https://github.com/alperennkirca))
